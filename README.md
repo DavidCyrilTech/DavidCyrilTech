@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:83eaf1,100:63a4ff&height=200&text=David%20Cyril%20Technologies&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20|%20API%20Developer%20|%20Software%20Enginner&descAlignY=55&descSize=15"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:83eaf1,100:63a4ff&height=200&text=Sayan%20OAI%20Technologies&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20|%20API%20Developer%20|%20Software%20Enginner&descAlignY=55&descSize=15"/>
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=30&duration=4000&pause=1000&color=63A4FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+David+Cyril;Welcome+to+My+Profile!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=30&duration=4000&pause=1000&color=63A4FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+ꕶᴀʏᴀɴ+ᴏᴀɪ 🌐;Welcome+to+My+Profile!" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,12 +12,12 @@
 
 <div align="center">
   
-![](https://github-readme-stats.vercel.app/api?username=DavidCyrilTech&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-stats.vercel.app/api?username=kajju027&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
   
 </div>
 
 <p align="center">
-<a href="https://donate.david-cyril.net.ng"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-%E2%98%95️-orange?style=for-the-badge" /></a>
+<a href="https://sayan-mete.onrender.com"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-%E2%98%95️-orange?style=for-the-badge" /></a>
 </p>
 
 <p align="center">
@@ -32,12 +32,12 @@
 
   
 
-<a href="https://wa.me/2349066528353"><img src="https://img.shields.io/badge/Contact David-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<a href="https://wa.me/918972767390"><img src="https://img.shields.io/badge/Contact David-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 <a href="https://whatsapp.com/channel/0029VaeRru3ADTOEKPCPom0L"><img src="https://img.shields.io/badge/Join Official Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-<a href="https://www.youtube.com/@DavidCyril_TECH"><img src="https://img.shields.io/badge/Subscribe-ff0000?style=for-the-badge&logo=youtube&logoColor=ff000000&link=https://www.youtube.com/@DavidCyril_TECH" /><br>
+<a href="https://www.youtube.com/@sayan-mete027"><img src="https://img.shields.io/badge/Subscribe-ff0000?style=for-the-badge&logo=youtube&logoColor=ff000000&link=https://www.youtube.com/@sayan-mete027" /><br>
 
   <br>
-  <img width="100%" src="https://github-widgetbox.vercel.app/api/profile?username=DavidCyrilTech&data=followers,repositories,stars,commits&theme=nautical"/>
+  <img width="100%" src="https://github-widgetbox.vercel.app/api/profile?username=kajju027&data=followers,repositories,stars,commits&theme=nautical"/>
 </div>
 
 <div align="center">
@@ -58,24 +58,24 @@
 
 <div align="center">
   <h2>📊 GitHub Stats</h2>
-  <img src="https://github-stats-alpha.vercel.app/api?username=DavidCyrilTech&cc=000&tc=fff&ic=fff&bc=000" alt="Stats">
+  <img src="https://github-stats-alpha.vercel.app/api?username=kajju027&cc=000&tc=fff&ic=fff&bc=000" alt="Stats">
   
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DavidCyrilTech&theme=tokyonight" width="100%">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kajju027&theme=tokyonight" width="100%">
   
   <p align="center">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DavidCyrilTech&theme=tokyonight" width="45%">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DavidCyrilTech&theme=tokyonight" width="45%">
+    <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kajju027&theme=tokyonight" width="45%">
+    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=kajju027&theme=tokyonight" width="45%">
   </p>
 </div>
 
 <div align="center">
   <h2>🏆 GitHub Trophies</h2>
-  <img src="https://github-profile-trophy.vercel.app/?username=DavidCyrilTech&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" width="100%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=kajju027&theme=algolia&no-frame=true&no-bg=true&margin-w=4&column=7" width="100%"/>
 </div>
 
 <div align="center">
   <h2>📈 Contribution Graph</h2>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DavidCyrilTech&bg_color=0d1117&color=63a4ff&line=83eaf1&point=63a4ff&area=true&hide_border=true&radius=8" width="100%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kajju027&bg_color=0d1117&color=63a4ff&line=83eaf1&point=63a4ff&area=true&hide_border=true&radius=8" width="100%">
 </div>
 
 
